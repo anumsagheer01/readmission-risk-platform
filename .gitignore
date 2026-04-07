@@ -1,0 +1,10 @@
+output/
+staging/patient_features/
+staging/conditions/
+staging/encounters/
+staging/medications/
+models/
+__pycache__/
+*.pkl
+.env
+*.jar

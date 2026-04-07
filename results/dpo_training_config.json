@@ -1,0 +1,12 @@
+{
+  "model": "google/flan-t5-small",
+  "training_library": "trl (HuggingFace)",
+  "beta": 0.1,
+  "learning_rate": 0.0001,
+  "epochs": 3,
+  "batch_size": 4,
+  "gradient_accumulation_steps": 4,
+  "warmup_ratio": 0.1,
+  "total_pairs": 0,
+  "note": "DPO pairs constructed. Fine-tuning requires GPU (Google Colab T4 recommended)."
+}
