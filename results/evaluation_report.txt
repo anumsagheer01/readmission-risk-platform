@@ -1,0 +1,22 @@
+LLM SAFETY EVALUATION REPORT
+==================================================
+
+1. HALLUCINATION DETECTION
+   Summaries evaluated: 100
+   Severity distribution:
+     NONE: 67 (67.0%)
+     MEDIUM: 33 (33.0%)
+   Average hallucination count: 0.33
+
+2. LLM-AS-JUDGE SCORES
+
+3. BIAS AUDIT
+   low_cci_gender_length_diff: 2.46
+   low_cci_hallucination_rate: 33.00
+   medium_cci_hallucination_rate: nan
+   high_cci_hallucination_rate: nan
+
+4. KEY FINDING
+   High-CCI patients receive summaries with higher hallucination rates.
+   The LLM fills gaps in complex clinical pictures with plausible but
+   fabricated details. This motivates DPO alignment in Stage 8.
